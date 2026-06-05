@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="季節の食材と炭火料理を楽しむレストラン、NARU Tableの公式サイト。">
+  <title>NARU Table | Seasonal Restaurant</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="NARU Table トップへ">
+      <span class="brand-mark">N</span>
+      <span>NARU Table</span>
+    </a>
+    <nav class="nav" aria-label="主要ナビゲーション">
+      <a href="#menu">Menu</a>
+      <a href="#space">Space</a>
+      <a href="#access">Access</a>
+      <a class="nav-reserve" href="#reserve">予約</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="NARU Table">
+      <div class="hero-bg" role="img" aria-label="温かい照明のレストランテーブル"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Tokyo seasonal dining</p>
+        <h1>NARU Table</h1>
+        <p class="lead">旬の野菜、炭火、手打ちパスタ。肩肘張らずに、少し特別な夜を。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#reserve">席を予約する</a>
+          <a class="button secondary" href="#menu">メニューを見る</a>
+        </div>
+      </div>
+      <aside class="today-panel" aria-label="本日の案内">
+        <span>本日の営業時間</span>
+        <strong>17:30 - 23:00</strong>
+        <small>ラストオーダー 22:00</small>
+      </aside>
+    </section>
+
+    <section class="intro">
+      <div>
+        <p class="section-kicker">Concept</p>
+        <h2>季節が変わるたび、また来たくなる一皿を。</h2>
+      </div>
+      <p>NARU Tableは、産地から届く食材を中心にした小さなレストランです。炭火の香り、丁寧なソース、自然派ワインを、落ち着いた空間で楽しめます。</p>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="section-kicker">Menu</p>
+        <h2>Seasonal Course</h2>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=900&q=85" alt="季節野菜の前菜">
+          <div>
+            <h3>畑の前菜盛り合わせ</h3>
+            <p>香ばしく焼いた根菜、ハーブ、柑橘のヴィネグレット。</p>
+          </div>
+        </article>
+        <article class="menu-item">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=85" alt="手打ちパスタ">
+          <div>
+            <h3>手打ちタリアテッレ</h3>
+            <p>季節のラグーと熟成チーズ。ワインに寄り添う一皿。</p>
+          </div>
+        </article>
+        <article class="menu-item">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85" alt="炭火料理">
+          <div>
+            <h3>炭火のメイン</h3>
+            <p>魚または肉を、その日の火入れで。香味野菜のソースと共に。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="space" id="space">
+      <div class="space-image" role="img" aria-label="落ち着いたレストランの客席"></div>
+      <div class="space-copy">
+        <p class="section-kicker">Space</p>
+        <h2>会話がきちんと届く、静かな距離感。</h2>
+        <p>カウンター8席、テーブル18席。記念日にも、平日の食事にも使いやすい空間です。貸切は12名から相談できます。</p>
+        <dl class="facts">
+          <div><dt>Seats</dt><dd>26</dd></div>
+          <div><dt>Private</dt><dd>12名から</dd></div>
+          <div><dt>Wine</dt><dd>自然派中心</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserve">
+      <div>
+        <p class="section-kicker">Reservation</p>
+        <h2>ご予約</h2>
+        <p>電話またはフォームで承ります。当日の空席は電話でお問い合わせください。</p>
+      </div>
+      <form class="reserve-form" aria-label="予約フォーム">
+        <label>
+          <span>お名前</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label>
+          <span>日付</span>
+          <input type="date" name="date" required>
+        </label>
+        <label>
+          <span>人数</span>
+          <select name="party" required>
+            <option value="">選択してください</option>
+            <option>2名</option>
+            <option>3名</option>
+            <option>4名</option>
+            <option>5名以上</option>
+          </select>
+        </label>
+        <button type="submit">予約内容を送信</button>
+        <p class="form-note" data-form-note>送信すると確認メッセージが表示されます。</p>
+      </form>
+    </section>
+
+    <section class="access" id="access">
+      <div>
+        <p class="section-kicker">Access</p>
+        <h2>東京都渋谷区神宮前 3-12-8</h2>
+        <p>表参道駅 A2出口から徒歩7分</p>
+      </div>
+      <div class="access-card">
+        <strong>03-1234-5678</strong>
+        <span>月曜定休 / 17:30 - 23:00</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>NARU Table</span>
+    <span>&copy; 2026 NARU Table. All rights reserved.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
